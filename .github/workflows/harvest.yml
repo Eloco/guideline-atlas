@@ -1,0 +1,139 @@
+name: harvest
+
+on:
+  schedule:
+    - cron: "17 5 * * *"      # daily at 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "Max item pages to enrich this run"
+        default: "25"
+      mirror_pdf:
+        description: "Mirror PDFs where crawling is permitted (true/false)"
+        default: "false"
+
+# Explicit shell: bash enables pipefail, so a crashing harvester piped
+# into tee fails the step instead of silently publishing partial data.
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # Engine source: deploy key (read-only) > PAT > local harvester/ (single-repo mode)
+      - name: Resolve engine
+        env:
+          ENGINE_KEY: ${{ secrets.ENGINE_KEY }}
+          HARVESTER_PAT: ${{ secrets.HARVESTER_PAT }}
+          HARVESTER_REPO: ${{ vars.HARVESTER_REPO }}
+        run: |
+          set -e
+          if [ -n "$ENGINE_KEY" ] && [ -n "$HARVESTER_REPO" ]; then
+            printf '%s\n' "$ENGINE_KEY" > "$RUNNER_TEMP/engine_key"
+            chmod 600 "$RUNNER_TEMP/engine_key"
+            GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/engine_key -o StrictHostKeyChecking=accept-new" \
+              git clone --depth 1 "git@github.com:${HARVESTER_REPO}.git" .engine
+            echo "ENGINE=.engine" >> "$GITHUB_ENV"
+          elif [ -n "$HARVESTER_PAT" ] && [ -n "$HARVESTER_REPO" ]; then
+            git clone --depth 1 "https://x-access-token:${HARVESTER_PAT}@github.com/${HARVESTER_REPO}.git" .engine
+            echo "ENGINE=.engine" >> "$GITHUB_ENV"
+          elif [ -f run.py ]; then
+            echo "ENGINE=$GITHUB_WORKSPACE" >> "$GITHUB_ENV"
+          else
+            echo "::error::No engine available: set ENGINE_KEY/HARVESTER_PAT + HARVESTER_REPO, or commit run.py + harvester/ for single-repo mode."
+            exit 1
+          fi
+
+      - name: Harvest
+        env:
+          MAX_NEW: ${{ github.event.inputs.max_new || '20' }}
+          MIRROR: ${{ github.event.inputs.mirror_pdf || 'false' }}
+        run: |
+          set -e
+          FLAGS=""
+          if [ "$MIRROR" = "true" ]; then FLAGS="--download-pdf --pdf-dir pdf"; fi
+          python3 "$ENGINE/run.py" \
+            --data-dir data --docs-dir docs --pdf-dir pdf \
+            --pubmed-limit 60 --hub-limit 25 --enrich-limit "$MAX_NEW" $FLAGS \
+            | tee run-summary.json
+
+      # Delete the engine after use: no harvesting code is ever written into this repo
+      - name: Wipe engine
+        if: always()
+        run: rm -rf .engine "$RUNNER_TEMP/engine_key"
+
+      # Gate: refuse to commit/deploy a broken or shrunken index
+      - name: Validate output
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          import xml.etree.ElementTree as ET
+          doc = json.load(open("data/index.json"))
+          total = len(doc["items"])
+          assert total > 0, "index is empty"
+          assert doc["meta"]["count"] == total, "meta.count mismatch"
+          summary = json.load(open("run-summary.json"))
+          assert summary["total"] == total, "summary total mismatch"
+          ET.parse("docs/feed.xml")
+          assert open("docs/index.html").read(200), "index.html empty"
+          print(f"validate ok: {total} entries")
+          PY
+
+      - name: Commit index
+        run: |
+          git config user.name  "atlas-bot"
+          git config user.email "atlas-bot@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: harvest $(date -u +%Y-%m-%dT%H:%MZ) $(cat run-summary.json)"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+      - name: Attach PDFs to release
+        if: github.event.inputs.mirror_pdf == 'true'
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: pdf-${{ github.run_id }}
+          name: "PDF snapshot ${{ github.run_id }}"
+          files: pdf/*.pdf
+          fail_on_unmatched_files: false
+
+      # Single authoritative copy lives in data/; docs/index.json is
+      # materialized only inside the Pages artifact, never committed.
+      - name: Stage Pages artifact
+        run: cp data/index.json docs/index.json
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    needs: crawl
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

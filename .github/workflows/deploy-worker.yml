@@ -1,0 +1,52 @@
+name: deploy-worker
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "data/index.json"
+      - "wrangler.jsonc"
+      - ".github/workflows/deploy-worker.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    # 仓库变量 CF_DEPLOY 置为 ready 后才真正部署，避免没有凭据时飘红
+    if: vars.CF_DEPLOY == 'ready'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 脚本名就是 Worker 子域名，仓库公开，所以只从 secret 取。
+      - name: Inject worker name
+        env:
+          WORKER_NAME: ${{ secrets.WORKER_NAME }}
+        run: |
+          set -euo pipefail
+          if [ -z "${WORKER_NAME:-}" ]; then echo "WORKER_NAME 未配置"; exit 1; fi
+          sed -i "s|\"name\": *\"[^\"]*\"|\"name\": \"${WORKER_NAME}\"|" wrangler.jsonc
+          echo "worker name injected (${#WORKER_NAME} chars)"
+
+      - name: Assemble site
+        run: |
+          set -euo pipefail
+          rm -rf dist && mkdir -p dist
+          cp -R docs/. dist/
+          find dist -name "*.md" -delete
+          # Pages used to inject data/index.json as an artifact; the Worker serves
+          # dist/ verbatim, so the machine-readable index has to be placed here or
+          # every /index.json link 404s on the public site.
+          cp data/index.json dist/index.json
+          du -sh dist && ls dist | head -20
+
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: deploy

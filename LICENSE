@@ -1,0 +1,13 @@
+Guideline Atlas — index data and documentation
+
+The structured index (data/index.json), the generated catalog page and
+the RSS feed in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+This license covers only the metadata compiled here (titles,
+organizations, dates, DOIs and official URLs). The guidelines
+themselves remain the copyright of their publishers (ACC/AHA, ESC,
+WHO, USPSTF and others); this project is a navigation layer and does
+not redistribute guideline full text except where a publisher permits
+mirroring. Nothing here is medical advice.

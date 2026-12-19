@@ -1,0 +1,8 @@
+{
+  // 脚本名 = *.workers.dev 子域名。仓库公开，故不写真名：CI 从 secret WORKER_NAME 注入。
+  "name": "__INJECTED_BY_CI__",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

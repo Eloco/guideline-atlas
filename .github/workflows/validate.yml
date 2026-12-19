@@ -1,0 +1,30 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/index.json"
+      - "wiki/**"
+      - "docs/wiki/**"
+      - "scripts/validate.py"
+      - ".github/workflows/validate.yml"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Rules, not habits: the wiki exists in five languages, so a heading
+      # count that drifts in one of them is invisible to review.
+      - name: Structure rules
+        run: python3 scripts/validate.py
