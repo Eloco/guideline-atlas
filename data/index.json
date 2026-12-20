@@ -1,0 +1,2167 @@
+{
+ "meta": {
+  "version": 1,
+  "generated_at": "2026-12-19T10:51:17Z",
+  "count": 122
+ },
+ "items": {
+  "doi:10.1001/jama.2025.24288": {
+   "source": "pubmed",
+   "org": "AMA",
+   "title": "World Health Organization Guideline on the Use and Indications of Glucagon-Like Peptide-1 Therapies for the Treatment of Obesity in Adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41324410/",
+   "doi": "10.1001/jama.2025.24288",
+   "pmcid": "",
+   "published": "2026-02-03",
+   "kind": "guideline",
+   "key": "doi:10.1001/jama.2025.24288",
+   "slug": "2026-world-health-organization-guideline-on-the-use-and-indicatio",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "JAMA"
+  },
+  "doi:10.1016/j.chest.2025.12.008": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Structure of a Bronchiectasis and Nontuberculous Mycobacteria Care Center: A Position Statement by the Bronchiectasis & NTM Association",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41421573/",
+   "doi": "10.1016/j.chest.2025.12.008",
+   "pmcid": "PMC13084199",
+   "published": "2026-05",
+   "kind": "statement",
+   "key": "doi:10.1016/j.chest.2025.12.008",
+   "slug": "2026-structure-of-a-bronchiectasis-and-nontuberculous-mycobacteri",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Chest"
+  },
+  "doi:10.1016/j.chest.2025.12.010": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Challenges and Recommendations for Integrating Circadian Medicine in Critical Care: A Roadmap",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41429288/",
+   "doi": "10.1016/j.chest.2025.12.010",
+   "pmcid": "PMC13083041",
+   "published": "2026-04",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2025.12.010",
+   "slug": "2026-challenges-and-recommendations-for-integrating-circadian-med",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Chest"
+  },
+  "doi:10.1016/j.chest.2025.12.017": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "The Canadian Thoracic Society/Canadian Sleep Society Guideline on the Diagnosis of Obstructive Sleep Apnea in Children",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41887281/",
+   "doi": "10.1016/j.chest.2025.12.017",
+   "pmcid": "",
+   "published": "2026-08",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2025.12.017",
+   "slug": "2026-the-canadian-thoracic-society-canadian-sleep-society-guideli",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Systematic Review",
+    "Meta-Analysis"
+   ]
+  },
+  "doi:10.1016/j.chest.2026.06.006": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Pulmonary Embolism Reporting and Data System (PE-RADS™) v2026 for the Diagnosis of Acute Pulmonary Embolism on CT and MR Angiography",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42479001/",
+   "doi": "10.1016/j.chest.2026.06.006",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2026.06.006",
+   "slug": "2026-pulmonary-embolism-reporting-and-data-system-pe-rads-v2026-f",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.chest.2026.06.057": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42480819/",
+   "doi": "10.1016/j.chest.2026.06.057",
+   "pmcid": "PMC13796974",
+   "published": "2026-10",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2026.06.057",
+   "slug": "2026-management-of-adult-bronchiectasis-an-american-college-of-ch",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.chest.2026.06.058": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "OSA in Pregnancy: An American College of Chest Physicians Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42480820/",
+   "doi": "10.1016/j.chest.2026.06.058",
+   "pmcid": "PMC13796985",
+   "published": "2026-10",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2026.06.058",
+   "slug": "2026-osa-in-pregnancy-an-american-college-of-chest-physicians-cli",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.chest.2026.08.038": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Tobacco Treatment in the Inpatient Setting: An American College of Chest Physicians Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42685897/",
+   "doi": "10.1016/j.chest.2026.08.038",
+   "pmcid": "",
+   "published": "2026-09-02",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2026.08.038",
+   "slug": "2026-tobacco-treatment-in-the-inpatient-setting-an-american-colle",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.chest.2026.08.049": {
+   "source": "pubmed",
+   "org": "CHEST",
+   "title": "Social Media and Crisis Care Principles During Pandemics and Disasters: A Consensus Report From a Subgroup of the Task Force for Mass Critical Care",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42744113/",
+   "doi": "10.1016/j.chest.2026.08.049",
+   "pmcid": "",
+   "published": "2026-09-15",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.chest.2026.08.049",
+   "slug": "2026-social-media-and-crisis-care-principles-during-pandemics-and",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Chest",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.07.010": {
+   "title": "2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
+   "org": "ACC/AHA",
+   "published": "2025-08-14",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.07.010",
+   "doi": "10.1016/j.jacc.2025.07.010",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "doi:10.1016/j.jacc.2025.07.010",
+   "slug": "2025-2025-aha-acc-guideline-for-the-prevention-detection-evaluati",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "doi:10.1016/j.jacc.2025.09.003": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 ACC/AHA Clinical Performance and Quality Measures for Patients With Peripheral Artery Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Performance Measures",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41505788/",
+   "doi": "10.1016/j.jacc.2025.09.003",
+   "pmcid": "PMC13431739",
+   "published": "2026-08-25",
+   "kind": "report",
+   "key": "doi:10.1016/j.jacc.2025.09.003",
+   "slug": "2026-2026-acc-aha-clinical-performance-and-quality-measures-for-p",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.09.006": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41411480/",
+   "doi": "10.1016/j.jacc.2025.09.006",
+   "pmcid": "",
+   "published": "2026-02-24",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.09.006",
+   "slug": "2026-2025-acc-aha-hrs-isachd-scai-guideline-for-the-management",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "also_dois": [
+    "10.1161/CIR.0000000000001402"
+   ],
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/41411375/"
+   ],
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.10.015": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Opposing Legislative Mandates for ECG Screening in Competitive Athletes: A Report of the American College of Cardiology Solution Set Oversight Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41686106/",
+   "doi": "10.1016/j.jacc.2025.10.015",
+   "pmcid": "",
+   "published": "2026-04-14",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.10.015",
+   "slug": "2026-opposing-legislative-mandates-for-ecg-screening-in-competiti",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.10.018": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Diagnosis and Management of Cardiovascular Adverse Effects of Targeted Oncology Therapies: Bruton's Tyrosine Kinase, Immune Checkpoint, and Vascular Endothelial Growth Factor Inhibitors: 2025 ACC Concise Clinical Guidance: A Report of the American College of Cardiology Solution Set Oversight Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41369617/",
+   "doi": "10.1016/j.jacc.2025.10.018",
+   "pmcid": "",
+   "published": "2026-02-10",
+   "kind": "report",
+   "key": "doi:10.1016/j.jacc.2025.10.018",
+   "slug": "2026-diagnosis-and-management-of-cardiovascular-adverse-effects-o",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.11.001": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Optimization of Postpartum Care for Patients With and at Risk for Premature and Long-Term Cardiovascular Disease: 2026 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42171544/",
+   "doi": "10.1016/j.jacc.2025.11.001",
+   "pmcid": "",
+   "published": "2026-11-03",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.11.001",
+   "slug": "2026-optimization-of-postpartum-care-for-patients-with-and-at-ris",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.11.003": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Nutrition and Front-of-Package Food Labeling as a Catalyst for Cardiovascular Health: 2025 ACC Concise Clinical Guidance: A Report of the American College of Cardiology Solution Set Oversight Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41348071/",
+   "doi": "10.1016/j.jacc.2025.11.003",
+   "pmcid": "",
+   "published": "2026-02-10",
+   "kind": "report",
+   "key": "doi:10.1016/j.jacc.2025.11.003",
+   "slug": "2026-nutrition-and-front-of-package-food-labeling-as-a-catalyst",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.11.005": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41712898/",
+   "doi": "10.1016/j.jacc.2025.11.005",
+   "pmcid": "",
+   "published": "2026-04-07",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.11.005",
+   "slug": "2026-2026-aha-acc-accp-acep-chest-scai-shm-sir-svm",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "also_dois": [
+    "10.1161/CIR.0000000000001415"
+   ],
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/41712677/",
+    "https://www.acc.org/Guidelines"
+   ],
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.11.007": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2025 Adults With Congenital Heart Disease Guideline-at-a-Glance",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41411479/",
+   "doi": "10.1016/j.jacc.2025.11.007",
+   "pmcid": "",
+   "published": "2026-02-24",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.11.007",
+   "slug": "2026-2025-adults-with-congenital-heart-disease-guideline-at-a-gla",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.11.016": {
+   "title": "2026 ACC/AHA Guideline for the Management of Dyslipidemia",
+   "org": "ACC/AHA",
+   "published": "2026-03-13",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.016",
+   "doi": "10.1016/j.jacc.2025.11.016",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "doi:10.1016/j.jacc.2025.11.016",
+   "slug": "2026-2026-acc-aha-guideline-for-the-management-of-dyslipidemia",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/41824590/"
+   ],
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.11.020": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Outpatient Management of Isolated Left-to-Right Shunt Lesions in Pediatric Patients: 2026 ACC Concise Clinical Guidance: A Report of the American College of Cardiology Solution Set Oversight Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41885674/",
+   "doi": "10.1016/j.jacc.2025.11.020",
+   "pmcid": "",
+   "published": "2026-06-09",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.11.020",
+   "slug": "2026-outpatient-management-of-isolated-left-to-right-shunt-lesion",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2025.11.027": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Management of Peripheral Artery Disease in Adults With Diabetes: 2025 ACC Scientific Statement: A Report of the American College of Cardiology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41405527/",
+   "doi": "10.1016/j.jacc.2025.11.027",
+   "pmcid": "",
+   "published": "2026-08-25",
+   "kind": "statement",
+   "key": "doi:10.1016/j.jacc.2025.11.027",
+   "slug": "2026-management-of-peripheral-artery-disease-in-adults-with-diabe",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "J Am Coll Cardiol"
+  },
+  "doi:10.1016/j.jacc.2025.12.023": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 Acute Pulmonary Embolism Guideline-at-a-Glance",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41729142/",
+   "doi": "10.1016/j.jacc.2025.12.023",
+   "pmcid": "",
+   "published": "2026-04-07",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2025.12.023",
+   "slug": "2026-2026-acute-pulmonary-embolism-guideline-at-a-glance",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.01.074": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 ACC/AHA/HRS Advanced Training Statement on Clinical Cardiac Electrophysiology (Revision of the 2015 ACC/AHA/HRS Advanced Training Statement on Clinical Cardiac Electrophysiology): A Report of the ACC Competency Management Committee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42018465/",
+   "doi": "10.1016/j.jacc.2026.01.074",
+   "pmcid": "",
+   "published": "2026-09-29",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.01.074",
+   "slug": "2026-2026-acc-aha-hrs-advanced-training-statement-on-clinical-car",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.02.4869": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Clinical Guidelines as a Continuous Work in Progress: Moving at the Speed of Science",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41824591/",
+   "doi": "10.1016/j.jacc.2026.02.4869",
+   "pmcid": "",
+   "published": "2026-05-19",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.02.4869",
+   "slug": "2026-clinical-guidelines-as-a-continuous-work-in-progress-moving-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.02.4872": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 Dyslipidemia Guideline-at-a-Glance",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41848468/",
+   "doi": "10.1016/j.jacc.2026.02.4872",
+   "pmcid": "",
+   "published": "2026-05-19",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.02.4872",
+   "slug": "2026-2026-dyslipidemia-guideline-at-a-glance",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.02.5069": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Operator and Institutional Recommendations and Requirements for Tricuspid Interventions: 2026 ACC/AHA/ASE/HRS/STS Expert Consensus Systems of Care Document: A Joint Report of the American College of Cardiology, the American Heart Association, the American Society of Echocardiography, the Heart Rhythm Society, and the Society of Thoracic Surgeons",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41879573/",
+   "doi": "10.1016/j.jacc.2026.02.5069",
+   "pmcid": "",
+   "published": "2026-06-16",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.02.5069",
+   "slug": "2026-operator-and-institutional-recommendations-and-requirements-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.03.056": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42265997/",
+   "doi": "10.1016/j.jacc.2026.03.056",
+   "pmcid": "PMC13399222",
+   "published": "2026-06-09",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.03.056",
+   "slug": "2026-2026-aha-acc-ada-asn-guideline-for-the-prevention-detection",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "also_dois": [
+    "10.1161/CIR.0000000000001453"
+   ],
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/42263157/",
+    "https://www.acc.org/Guidelines"
+   ],
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.05.033": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Direct Oral Anticoagulants in Primary and Secondary Prevention of Thrombotic Events: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42377292/",
+   "doi": "10.1016/j.jacc.2026.05.033",
+   "pmcid": "",
+   "published": "2026-09-15",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.05.033",
+   "slug": "2026-direct-oral-anticoagulants-in-primary-and-secondary-preventi",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.06.017": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42813718/",
+   "doi": "10.1016/j.jacc.2026.06.017",
+   "pmcid": "",
+   "published": "2026-09-29",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.06.017",
+   "slug": "2026-2026-aha-acc-acs-asnc-hrs-sca-scct-scmr-svm",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "also_dois": [
+    "10.1161/CIR.0000000000001472"
+   ],
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/42804570/"
+   ],
+   "journal": "J Am Coll Cardiol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.08.038": {
+   "title": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease",
+   "org": "ACC/AHA",
+   "published": "2026-12-10",
+   "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.038",
+   "doi": "10.1016/j.jacc.2026.08.038",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "doi:10.1016/j.jacc.2026.08.038",
+   "slug": "2026-2026-acc-aha-guideline-on-the-primary-prevention-of-cardiova",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Coll Cardiol",
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/43170459/"
+   ],
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "doi:10.1016/j.jacc.2026.10.060": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "journal": "J Am Coll Cardiol",
+   "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
+   "doi": "10.1016/j.jacc.2026.10.060",
+   "pmcid": "",
+   "published": "2026-12-14",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ],
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jacc.2026.10.060",
+   "slug": "2026-2026-aha-acc-amssm-hrs-paces-scmr-guideline-for-the",
+   "first_seen": "2026-12-18T11:26:45Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "doi:10.1016/j.jchf.2026.102943": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "Kidney Disease and Heart Failure: Recent Advances and Current Challenges: Conclusions From a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41793402/",
+   "doi": "10.1016/j.jchf.2026.102943",
+   "pmcid": "PMC13092174",
+   "published": "2026-04",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.jchf.2026.102943",
+   "slug": "2026-kidney-disease-and-heart-failure-recent-advances-and-current",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "also_dois": [
+    "10.1016/j.kint.2025.10.011"
+   ],
+   "also_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/41791738/"
+   ],
+   "journal": "JACC Heart Fail",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "doi:10.1016/j.kint.2025.06.005": {
+   "source": "pubmed",
+   "org": "KDIGO",
+   "title": "Executive Summary of the KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease (CKD)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41485807/",
+   "doi": "10.1016/j.kint.2025.06.005",
+   "pmcid": "",
+   "published": "2026-01",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.kint.2025.06.005",
+   "slug": "2026-executive-summary-of-the-kdigo-2026-clinical-practice-guidel",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Kidney Int"
+  },
+  "doi:10.1016/j.kint.2025.06.006": {
+   "source": "pubmed",
+   "org": "KDIGO",
+   "title": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease (CKD)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41485812/",
+   "doi": "10.1016/j.kint.2025.06.006",
+   "pmcid": "",
+   "published": "2026-01",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.kint.2025.06.006",
+   "slug": "2026-kdigo-2026-clinical-practice-guideline-for-the-management-of",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Kidney Int"
+  },
+  "doi:10.1016/j.kint.2026.04.040": {
+   "source": "pubmed",
+   "org": "KDIGO",
+   "title": "The Hear My Last Wish initiative: leveraging voiceprint technology to bridge the gap between donor intent and family consent in Taiwan",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42342073/",
+   "doi": "10.1016/j.kint.2026.04.040",
+   "pmcid": "",
+   "published": "2026-09",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.kint.2026.04.040",
+   "slug": "2026-the-hear-my-last-wish-initiative-leveraging-voiceprint-techn",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Kidney Int",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1016/j.kint.2026.09.015": {
+   "source": "pubmed",
+   "org": "KDIGO",
+   "title": "Technology-supported solutions to improve guideline-informed care for kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42849793/",
+   "doi": "10.1016/j.kint.2026.09.015",
+   "pmcid": "",
+   "published": "2026-10-08",
+   "kind": "guideline",
+   "key": "doi:10.1016/j.kint.2026.09.015",
+   "slug": "2026-technology-supported-solutions-to-improve-guideline-informed",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Kidney Int",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1053/j.gastro.2025.08.039": {
+   "source": "pubmed",
+   "org": "AGA",
+   "title": "AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel Disease: Expert Review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41579011/",
+   "doi": "10.1053/j.gastro.2025.08.039",
+   "pmcid": "",
+   "published": "2026-02",
+   "kind": "guideline",
+   "key": "doi:10.1053/j.gastro.2025.08.039",
+   "slug": "2026-aga-clinical-practice-update-on-inpatient-management-of-adul",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z",
+   "journal": "Gastroenterology",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "doi:10.1053/j.gastro.2025.12.012": {
+   "source": "pubmed",
+   "org": "AGA",
+   "title": "Multi-Society Expert Panel Consensus Guidance Regarding Clinical Assessment and Clinical Trial Endpoints in Adults With Alpha-1 Antitrypsin Deficiency-Associated Liver Disease",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41390004/",
+   "doi": "10.1053/j.gastro.2025.12.012",
+   "pmcid": "",
+   "published": "2026-04",
+   "kind": "consensus",
+   "key": "doi:10.1053/j.gastro.2025.12.012",
+   "slug": "2026-multi-society-expert-panel-consensus-guidance-regarding-clin",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Gastroenterology"
+  },
+  "doi:10.1053/j.gastro.2026.03.006": {
+   "source": "pubmed",
+   "org": "AGA",
+   "title": "AGA Clinical Practice Update on Risk Stratification and Emerging Surveillance Strategies for Hepatocellular Carcinoma: Expert Review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42017860/",
+   "doi": "10.1053/j.gastro.2026.03.006",
+   "pmcid": "PMC13293225",
+   "published": "2026-06",
+   "kind": "guideline",
+   "key": "doi:10.1053/j.gastro.2026.03.006",
+   "slug": "2026-aga-clinical-practice-update-on-risk-stratification-and-emer",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Gastroenterology",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1053/j.gastro.2026.03.008": {
+   "source": "pubmed",
+   "org": "AGA",
+   "title": "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Inflammatory Bowel Disease: Expert Review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42138670/",
+   "doi": "10.1053/j.gastro.2026.03.008",
+   "pmcid": "",
+   "published": "2026-07",
+   "kind": "guideline",
+   "key": "doi:10.1053/j.gastro.2026.03.008",
+   "slug": "2026-aga-clinical-practice-update-on-management-of-clostridioides",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Gastroenterology",
+   "pubtypes": [
+    "Journal Article",
+    "Review",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1053/j.gastro.2026.08.025": {
+   "source": "pubmed",
+   "org": "AGA",
+   "title": "AGA/AASLD Clinical Practice Guideline on Management of Primary Biliary Cholangitis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42914292/",
+   "doi": "10.1053/j.gastro.2026.08.025",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.1053/j.gastro.2026.08.025",
+   "slug": "2026-aga-aasld-clinical-practice-guideline-on-management-of-prima",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Gastroenterology",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1093/ajrccm/aamag302": {
+   "source": "pubmed",
+   "org": "ATS",
+   "title": "Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42371750/",
+   "doi": "10.1093/ajrccm/aamag302",
+   "pmcid": "PMC13519360",
+   "published": "2026-09-01",
+   "kind": "guideline",
+   "key": "doi:10.1093/ajrccm/aamag302",
+   "slug": "2026-noninvasive-respiratory-support-for-adult-patients-with-acut",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Am J Respir Crit Care Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1093/ajrccm/aamag375": {
+   "source": "pubmed",
+   "org": "ATS",
+   "title": "An update to the classification, evaluation, and management of childhood interstitial lung disease in infancy: an official American Thoracic Society Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42496593/",
+   "doi": "10.1093/ajrccm/aamag375",
+   "pmcid": "",
+   "published": "2026-10-01",
+   "kind": "guideline",
+   "key": "doi:10.1093/ajrccm/aamag375",
+   "slug": "2026-an-update-to-the-classification-evaluation-and-management-of",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Am J Respir Crit Care Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1093/cid/ciaf460": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections-Selection of Antibiotic Therapy for Complicated Urinary Tract Infections",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41419213/",
+   "doi": "10.1093/cid/ciaf460",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf460",
+   "slug": "2026-clinical-practice-guidelines-by-infectious-diseases-society-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Clin Infect Dis"
+  },
+  "doi:10.1093/cid/ciaf461": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections - Timing of Intravenous to Oral Antibiotics Transition for Complicated Urinary Tract Infections",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41414903/",
+   "doi": "10.1093/cid/ciaf461",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf461",
+   "slug": "2026-clinical-practice-guidelines-by-infectious-diseases-society--2",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Clin Infect Dis"
+  },
+  "doi:10.1093/cid/ciaf462": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41419448/",
+   "doi": "10.1093/cid/ciaf462",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf462",
+   "slug": "2026-clinical-practice-guidelines-by-infectious-diseases-society--3",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Clin Infect Dis"
+  },
+  "doi:10.1093/cid/ciaf668": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41343363/",
+   "doi": "10.1093/cid/ciaf668",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf668",
+   "slug": "2026-2025-clinical-practice-guideline-update-by-the-infectious-di",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Clin Infect Dis"
+  },
+  "doi:10.1093/cid/ciaf680": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41920902/",
+   "doi": "10.1093/cid/ciaf680",
+   "pmcid": "PMC13502200",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf680",
+   "slug": "2026-2025-clinical-practice-guideline-update-by-the-infectious-di-2",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "doi:10.1093/cid/ciaf681": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Baricitinib vs. Tocilizumab",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41920901/",
+   "doi": "10.1093/cid/ciaf681",
+   "pmcid": "PMC13502195",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciaf681",
+   "slug": "2026-2025-clinical-practice-guideline-update-by-the-infectious-di-3",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "doi:10.1093/cid/ciag114": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal COVID-19, Influenza, and RSV Infections in Immunocompromised Patients",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41766454/",
+   "doi": "10.1093/cid/ciag114",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciag114",
+   "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "doi:10.1093/cid/ciag115": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal COVID-19 Infections in Immunocompromised Patients",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41739597/",
+   "doi": "10.1093/cid/ciag115",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciag115",
+   "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the-2",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "doi:10.1093/cid/ciag116": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "IDSA 2025 Guideline on the Use of Vaccines for the Prevention of Seasonal Influenza Infections in Immunocompromised Patients",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41762115/",
+   "doi": "10.1093/cid/ciag116",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciag116",
+   "slug": "2026-idsa-2025-guideline-on-the-use-of-vaccines-for-the",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Systematic Review",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "doi:10.1093/cid/ciag117": {
+   "source": "pubmed",
+   "org": "IDSA",
+   "title": "IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal RSV Infections in Immunocompromised Patients",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41766598/",
+   "doi": "10.1093/cid/ciag117",
+   "pmcid": "",
+   "published": "2026-08-24",
+   "kind": "guideline",
+   "key": "doi:10.1093/cid/ciag117",
+   "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the-3",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Clin Infect Dis",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Systematic Review",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "doi:10.1093/eurheartj/ehag188": {
+   "source": "pubmed",
+   "org": "ESC",
+   "title": "Cardiac evaluation of paediatric athletes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41967042/",
+   "doi": "10.1093/eurheartj/ehag188",
+   "pmcid": "PMC13225883",
+   "published": "2026-06-02",
+   "kind": "consensus",
+   "key": "doi:10.1093/eurheartj/ehag188",
+   "slug": "2026-cardiac-evaluation-of-paediatric-athletes",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Eur Heart J",
+   "pubtypes": [
+    "Journal Article",
+    "Consensus Statement",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1161/cir.0000000000001423": {
+   "source": "pubmed",
+   "org": "ACC/AHA",
+   "title": "2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41824552/",
+   "doi": "10.1161/CIR.0000000000001423",
+   "pmcid": "",
+   "published": "2026-04-28",
+   "kind": "guideline",
+   "key": "doi:10.1161/cir.0000000000001423",
+   "slug": "2026-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Circulation",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1183/13993003.00097-2026": {
+   "source": "pubmed",
+   "org": "ERS",
+   "title": "ERS/ESGE/ESTS clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42167778/",
+   "doi": "10.1183/13993003.00097-2026",
+   "pmcid": "",
+   "published": "2026-08",
+   "kind": "guideline",
+   "key": "doi:10.1183/13993003.00097-2026",
+   "slug": "2026-ers-esge-ests-clinical-practice-guidelines-on-endobronchial-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Eur Respir J",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1183/13993003.01178-2026": {
+   "source": "pubmed",
+   "org": "ERS",
+   "title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
+   "doi": "10.1183/13993003.01178-2026",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.1183/13993003.01178-2026",
+   "slug": "2026-european-respiratory-society-clinical-practice-guidelines-up",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Eur Respir J",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1183/13993003.01186-2026": {
+   "source": "pubmed",
+   "org": "ERS",
+   "journal": "Eur Respir J",
+   "title": "ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
+   "doi": "10.1183/13993003.01186-2026",
+   "pmcid": "",
+   "published": "2026-12",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline",
+    "Systematic Review"
+   ],
+   "kind": "guideline",
+   "key": "doi:10.1183/13993003.01186-2026",
+   "slug": "2026-ers-esrs-clinical-practice-guideline-for-continuous-positive",
+   "first_seen": "2026-12-18T11:26:45Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "doi:10.1183/13993003.02224-2025": {
+   "source": "pubmed",
+   "org": "ERS",
+   "title": "Clinical practice guideline for the diagnosis of granulomatous-lymphocytic interstitial lung disease in patients with common variable immunodeficiency disorders: an ERS Clinical Research Collaboration",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42350065/",
+   "doi": "10.1183/13993003.02224-2025",
+   "pmcid": "PMC13612986",
+   "published": "2026-09",
+   "kind": "guideline",
+   "key": "doi:10.1183/13993003.02224-2025",
+   "slug": "2026-clinical-practice-guideline-for-the-diagnosis-of-granulomato",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Eur Respir J",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1183/13993003.02611-2025": {
+   "source": "pubmed",
+   "org": "ERS",
+   "title": "Clinical practice guideline for long COVID prevention and treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41856572/",
+   "doi": "10.1183/13993003.02611-2025",
+   "pmcid": "PMC13392456",
+   "published": "2026-07",
+   "kind": "guideline",
+   "key": "doi:10.1183/13993003.02611-2025",
+   "slug": "2026-clinical-practice-guideline-for-long-covid-prevention-and-tr",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Eur Respir J",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1212/wnl.0000000000214466": {
+   "source": "pubmed",
+   "org": "AAN",
+   "title": "Management of Functional Seizures Practice Guideline Executive Summary: Report of the AAN Guidelines Subcommittee",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41370742/",
+   "doi": "10.1212/WNL.0000000000214466",
+   "pmcid": "",
+   "published": "2026-01-13",
+   "kind": "guideline",
+   "key": "doi:10.1212/wnl.0000000000214466",
+   "slug": "2026-management-of-functional-seizures-practice-guideline-executi",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Neurology"
+  },
+  "doi:10.1212/wnl.0000000000214881": {
+   "source": "pubmed",
+   "org": "AAN",
+   "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42673560/",
+   "doi": "10.1212/WNL.0000000000214881",
+   "pmcid": "",
+   "published": "2026-10-13",
+   "kind": "guideline",
+   "key": "doi:10.1212/wnl.0000000000214881",
+   "slug": "2026-pharmacologic-treatment-for-migraine-prevention-in-adults-pr",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Neurology",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1681/asn.0000001068": {
+   "source": "pubmed",
+   "org": "ASN",
+   "title": "ASN Kidney Health Guidance on Conservative Management in People with Kidney Failure",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41848800/",
+   "doi": "10.1681/ASN.0000001068",
+   "pmcid": "PMC13117301",
+   "published": "2026-06-01",
+   "kind": "guideline",
+   "key": "doi:10.1681/asn.0000001068",
+   "slug": "2026-asn-kidney-health-guidance-on-conservative-management-in-peo",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Soc Nephrol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1681/asn.0000001230": {
+   "source": "pubmed",
+   "org": "ASN",
+   "title": "Executive Summary of the ASN Kidney Health Guidance on the Cardiovascular‑Kidney‑Metabolic Syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42684404/",
+   "doi": "10.1681/ASN.0000001230",
+   "pmcid": "PMC13641457",
+   "published": "2026-10-01",
+   "kind": "guideline",
+   "key": "doi:10.1681/asn.0000001230",
+   "slug": "2026-executive-summary-of-the-asn-kidney-health-guidance-on-the",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Soc Nephrol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.1681/asn.0000001231": {
+   "source": "pubmed",
+   "org": "ASN",
+   "title": "ASN Kidney Health Guidance on the Cardiovascular-Kidney-Metabolic Syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42684397/",
+   "doi": "10.1681/ASN.0000001231",
+   "pmcid": "PMC13641481",
+   "published": "2026-10-01",
+   "kind": "guideline",
+   "key": "doi:10.1681/asn.0000001231",
+   "slug": "2026-asn-kidney-health-guidance-on-the-cardiovascular-kidney-meta",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "J Am Soc Nephrol",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.2337/dc26-s010": {
+   "source": "pubmed",
+   "org": "ADA",
+   "title": "10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41358899/",
+   "doi": "10.2337/dc26-S010",
+   "pmcid": "PMC12690187",
+   "published": "2026-01-01",
+   "kind": "guideline",
+   "key": "doi:10.2337/dc26-s010",
+   "slug": "2026-10-cardiovascular-disease-and-risk-management-standards-of-c",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Diabetes Care"
+  },
+  "doi:10.7326/annals-25-02714": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Pharmacologic Treatments With Lifestyle Modifications in Nonpregnant Adults With Overweight or Obesity in Outpatient Settings: A Living Clinical Guideline From the American College of Physicians (April 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42296496/",
+   "doi": "10.7326/ANNALS-25-02714",
+   "pmcid": "",
+   "published": "2026-08",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-02714",
+   "slug": "2026-pharmacologic-treatments-with-lifestyle-modifications-in-non",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-25-03080": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for the Primary Care Management of Asthma",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41698207/",
+   "doi": "10.7326/ANNALS-25-03080",
+   "pmcid": "",
+   "published": "2026-04",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-03080",
+   "slug": "2026-a-synopsis-of-the-2025-u-s-department-of-veterans",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-25-03499": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41461086/",
+   "doi": "10.7326/ANNALS-25-03499",
+   "pmcid": "",
+   "published": "2026-03",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-03499",
+   "slug": "2026-2025-u-s-department-of-veterans-affairs-and-u-s",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T14:49:47Z",
+   "journal": "Ann Intern Med"
+  },
+  "doi:10.7326/annals-25-03766": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Outpatient Treatment of Confirmed COVID-19 in Symptomatic Adults: Living, Rapid Practice Points From the American College of Physicians (Version 3)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41662713/",
+   "doi": "10.7326/ANNALS-25-03766",
+   "pmcid": "",
+   "published": "2026-04",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-03766",
+   "slug": "2026-outpatient-treatment-of-confirmed-covid-19-in-symptomatic-ad",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-25-05026": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "COVID-19 Vaccines for 2025-2026 in Adults Who Are Not Pregnant or Immunocompromised: Rapid Practice Points From the American College of Physicians",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41730216/",
+   "doi": "10.7326/ANNALS-25-05026",
+   "pmcid": "",
+   "published": "2026-05",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-05026",
+   "slug": "2026-covid-19-vaccines-for-2025-2026-in-adults-who-are",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-25-05116": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Screening for Breast Cancer in Asymptomatic, Average-Risk Adult Females: A Guidance Statement From the American College of Physicians (Version 2)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41996183/",
+   "doi": "10.7326/ANNALS-25-05116",
+   "pmcid": "",
+   "published": "2026-06",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-05116",
+   "slug": "2026-screening-for-breast-cancer-in-asymptomatic-average-risk-adu",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-25-05485": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Respiratory Syncytial Virus Vaccines in Adults Who Are Not Pregnant or Immunocompromised: Rapid Practice Points From the American College of Physicians",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41771137/",
+   "doi": "10.7326/ANNALS-25-05485",
+   "pmcid": "",
+   "published": "2026-05",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-25-05485",
+   "slug": "2026-respiratory-syncytial-virus-vaccines-in-adults-who-are-not-p",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-26-00676": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Adult Overweight and Obesity Management: Updates From the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guidelines",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42636450/",
+   "doi": "10.7326/ANNALS-26-00676",
+   "pmcid": "",
+   "published": "2026-09",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-26-00676",
+   "slug": "2026-adult-overweight-and-obesity-management-updates-from-the-202",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-26-01205": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Pharmacologic Treatments for Females With Menopausal Vasomotor Symptoms: A Clinical Guideline From the American College of Physicians",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42832802/",
+   "doi": "10.7326/ANNALS-26-01205",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-26-01205",
+   "slug": "2026-pharmacologic-treatments-for-females-with-menopausal-vasomot",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-26-01374": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42735406/",
+   "doi": "10.7326/ANNALS-26-01374",
+   "pmcid": "",
+   "published": "2026-10",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-26-01374",
+   "slug": "2026-a-synopsis-of-the-2025-u-s-department-of-veterans-2",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-26-01499": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Tobacco Use Treatment: Synopsis of the 2026 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42766853/",
+   "doi": "10.7326/ANNALS-26-01499",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-26-01499",
+   "slug": "2026-tobacco-use-treatment-synopsis-of-the-2026-u-s-department",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "doi:10.7326/annals-26-02326": {
+   "source": "pubmed",
+   "org": "ACP",
+   "title": "Evaluation and Management of Anemia in Chronic Kidney Disease: Synopsis of the Kidney Disease: Improving Global Outcomes 2026 Clinical Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42735412/",
+   "doi": "10.7326/ANNALS-26-02326",
+   "pmcid": "",
+   "published": "2026-11",
+   "kind": "guideline",
+   "key": "doi:10.7326/annals-26-02326",
+   "slug": "2026-evaluation-and-management-of-anemia-in-chronic-kidney-diseas",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "journal": "Ann Intern Med",
+   "pubtypes": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "t:05c43593c3ec3f06": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Anxiety Disorders in Adults: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/anxiety-adults-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-06-20",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230627.pdf"
+   ],
+   "status": "ok",
+   "key": "t:05c43593c3ec3f06",
+   "slug": "recommendation-anxiety-disorders-in-adults-screening-united-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:065c3ae6c81e6ee3": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Latent Tuberculosis Infection in Adults: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-05-02",
+   "pdf": [
+    "https://www.cdc.gov/tb/publications/ltbi/pdf/LTBIbooklet508.pdf",
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230502.pdf",
+    "https://clinicalinfo.hiv.gov/sites/default/files/guidelines/documents/adult-adolescent-oi/guidelines-adult-adolescent-oi.pdf"
+   ],
+   "status": "ok",
+   "key": "t:065c3ae6c81e6ee3",
+   "slug": "recommendation-latent-tuberculosis-infection-in-adults-scree",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:06e867e6fb6a8c21": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Asymptomatic Bacteriuria in Adults: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+   "published": "2019-09-24",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2019/hoja-para-el-paciente-de-jama-190924.pdf",
+    "https://www.aafp.org/dam/AAFP/documents/patient_care/clinical_recommendations/cps-recommendations.pdf"
+   ],
+   "status": "ok",
+   "key": "t:06e867e6fb6a8c21",
+   "slug": "recommendation-asymptomatic-bacteriuria-in-adults-screening-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:109cafa740ee7844": {
+   "source": "who",
+   "org": "WHO",
+   "title": "Policies and interventions to create healthy school food environments: WHO guideline",
+   "url": "https://www.who.int/publications/i/item/9789240118324",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:109cafa740ee7844",
+   "slug": "policies-and-interventions-to-create-healthy-school-food-env",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-15T14:52:19Z"
+  },
+  "t:110c5c479a5e3cb7": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Depression and Suicide Risk in Adults: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-06-20",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230620.pdf",
+    "https://www.cdc.gov/prams/prams-data/mch-indicators/states/pdf/2019/All-Sites_PRAMS_Prevalence-of-Selected-Indicators_2016-2019_508.pdf",
+    "https://www.cdc.gov/nchs/data/vsrr/VSRR016.pdf"
+   ],
+   "status": "ok",
+   "key": "t:110c5c479a5e3cb7",
+   "slug": "recommendation-depression-and-suicide-risk-in-adults-screeni",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:1755ae85f998c490": {
+   "title": "2026 GOLD Report: Global Strategy for Prevention, Diagnosis and Management of COPD",
+   "org": "GOLD",
+   "published": "2025-11-12",
+   "url": "https://goldcopd.org/2026-gold-report/",
+   "kind": "report",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:1755ae85f998c490",
+   "slug": "2025-2026-gold-report-global-strategy-for-prevention-diagnosis-an",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:1f9888df498ff2c8": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Preventive Medication | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+   "published": "2021-09-28",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2021/hoja-para-el-paciente-de-jama-210928.pdf"
+   ],
+   "status": "ok",
+   "key": "t:1f9888df498ff2c8",
+   "slug": "recommendation-aspirin-use-to-prevent-preeclampsia-and-relat",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:1fdb260fae5b2a48": {
+   "source": "esc",
+   "org": "ESC",
+   "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/universal-definition-myocardial-infarction/",
+   "kind": "guideline",
+   "listed_at": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/",
+   "published": "",
+   "status": "ok",
+   "key": "t:1fdb260fae5b2a48",
+   "slug": "fifth-universal-definition-of-myocardial-infarction-2026",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:3242ccbb2ba40314": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2025-06-24",
+   "pdf": [
+    "https://www.cdc.gov/violence-prevention/media/pdf/resources-for-action/IPV-Prevention-Resource_508.pdf"
+   ],
+   "status": "ok",
+   "key": "t:3242ccbb2ba40314",
+   "slug": "recommendation-intimate-partner-violence-and-caregiver-abuse",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:35e6aa55b3ad83c9": {
+   "source": "gold",
+   "org": "GOLD",
+   "title": "2027 GOLD Report and Pocket Guide - Global Initiative for Chronic Obstructive Lung Disease - GOLD",
+   "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+   "kind": "report",
+   "listed_at": "https://goldcopd.org/",
+   "published": "2026-11-17",
+   "pdf": [
+    "https://goldcopd.org/wp-content/uploads/2026/11/KEY-CHANGES-GOLD-2027-13Nov2026.pdf",
+    "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf",
+    "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf"
+   ],
+   "status": "ok",
+   "key": "t:35e6aa55b3ad83c9",
+   "slug": "2026-2027-gold-report-and-pocket-guide-global-initiative-for-chro",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:3866c5f59f287039": {
+   "source": "who",
+   "org": "WHO",
+   "title": "WHO guidelines for malaria",
+   "url": "https://www.who.int/publications/i/item/guidelines-for-malaria",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "pdf": [
+    "https://cdn.who.int/media/docs/default-source/malaria/version-updates-to-the-who-guidelines-for-malaria.pdf?sfvrsn=8a667008_20"
+   ],
+   "status": "ok",
+   "key": "t:3866c5f59f287039",
+   "slug": "who-guidelines-for-malaria",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-15T14:52:19Z"
+  },
+  "t:3c6022cc9ede9752": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Hypertensive Disorders of Pregnancy: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertensive-disorders-pregnancy-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-09-19",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230919.pdf",
+    "https://www.cdc.gov/nchs/data/hestat/maternal-mortality-2021/E-Stat-Maternal-Mortality-Rates-H.pdf"
+   ],
+   "status": "ok",
+   "key": "t:3c6022cc9ede9752",
+   "slug": "recommendation-hypertensive-disorders-of-pregnancy-screening",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:3f93bd4808d4b559": {
+   "source": "who",
+   "org": "WHO",
+   "title": "WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention: use of human papillomavirus (HPV) DNA genotyping",
+   "url": "https://www.who.int/publications/i/item/9789240121744",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:3f93bd4808d4b559",
+   "slug": "who-guideline-for-screening-and-treatment-of-cervical-pre-ca",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:4b4b8602d8ee50f2": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Oral Health in Adults: Screening and Preventive Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-adults-screening-preventive-interventions",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-11-07",
+   "pdf": [
+    "https://www.hrsa.gov/sites/default/files/hrsa/oral-health/oral-health-2016-factsheet.pdf",
+    "https://www.hrsa.gov/sites/default/files/hrsa/oral-health/integration-oral-health.pdf",
+    "https://www.nidcr.nih.gov/sites/default/files/2017-10/hck1ocv.%40www.surgeon.fullrpt.pdf"
+   ],
+   "status": "ok",
+   "key": "t:4b4b8602d8ee50f2",
+   "slug": "recommendation-oral-health-in-adults-screening-and-preventiv",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:4cb8bac7ede7b091": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Anxiety in Children and Adolescents: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-anxiety-children-adolescents",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+   "published": "2022-10-11",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2022/hoja-para-el-paciente-de-jama-221011.pdf",
+    "https://downloads.aap.org/AAP/PDF/periodicity_schedule.pdf"
+   ],
+   "status": "ok",
+   "key": "t:4cb8bac7ede7b091",
+   "slug": "recommendation-anxiety-in-children-and-adolescents-screening",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:5317aa8f1dd5e13e": {
+   "source": "who",
+   "org": "WHO",
+   "title": "Guidelines for the prevention of bloodstream infections and other infections associated with the use of intravascular catheters: part 2: central venous catheters",
+   "url": "https://www.who.int/publications/i/item/9789240121805",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:5317aa8f1dd5e13e",
+   "slug": "guidelines-for-the-prevention-of-bloodstream-infections-and-",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:53369b5e4d2ce947": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Breastfeeding: Primary Care Behavioral Counseling Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breastfeeding-primary-care-interventions",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2025-04-11",
+   "status": "ok",
+   "key": "t:53369b5e4d2ce947",
+   "slug": "recommendation-breastfeeding-primary-care-behavioral-counsel",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:54376acff743e65e": {
+   "title": "Standards of Care in Diabetes—2026",
+   "org": "ADA",
+   "published": "2025-12-09",
+   "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:54376acff743e65e",
+   "slug": "2025-standards-of-care-in-diabetes-2026",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:54d9e55b41fc830d": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Oral Health in Children and Adolescents Aged 5 to 17 Years: Screening and Preventive Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/oral-health-children-adolescents-screening-preventive-interventions",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-11-07",
+   "pdf": [
+    "https://www.hrsa.gov/sites/default/files/hrsa/oral-health/oral-health-2016-factsheet.pdf",
+    "https://www.hrsa.gov/sites/default/files/hrsa/oral-health/integration-oral-health.pdf",
+    "https://www.nidcr.nih.gov/sites/default/files/2017-10/hck1ocv.%40www.surgeon.fullrpt.pdf"
+   ],
+   "status": "ok",
+   "key": "t:54d9e55b41fc830d",
+   "slug": "recommendation-oral-health-in-children-and-adolescents-aged-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:5ed28e9961fa816c": {
+   "source": "who",
+   "org": "WHO",
+   "title": "Consolidated HIV guidelines: service delivery",
+   "url": "https://www.who.int/publications/i/item/9789240124233",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:5ed28e9961fa816c",
+   "slug": "consolidated-hiv-guidelines-service-delivery",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-15T14:52:19Z"
+  },
+  "t:60e5ef3898405581": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Iron Deficiency and Iron Deficiency Anemia During Pregnancy: Screening and Supplementation | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-08-20",
+   "status": "ok",
+   "key": "t:60e5ef3898405581",
+   "slug": "recommendation-iron-deficiency-and-iron-deficiency-anemia-du",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:6466dde991ba5f88": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: BRCA-Related Cancer: Risk Assessment, Genetic Counseling, and Genetic Testing | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/brca-related-cancer-risk-assessment-genetic-counseling-and-genetic-testing",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+   "published": "2019-08-20",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2019/hoja-para-el-paciente-de-jama-190820.pdf"
+   ],
+   "status": "ok",
+   "key": "t:6466dde991ba5f88",
+   "slug": "2019-recommendation-brca-related-cancer-risk-assessment-genetic-c",
+   "first_seen": "2026-12-15T15:37:11Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:693c4755d55b9496": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Prevention of Child Maltreatment: Primary Care Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/child-maltreatment-primary-care-interventions",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-03-19",
+   "pdf": [
+    "https://www.cdc.gov/violenceprevention/pdf/CAN-Prevention-Technical-Package.pdf",
+    "https://www.cdc.gov/violenceprevention/pdf/ACEs-Prevention-Resource_508.pdf",
+    "https://sites.jamanetwork.com/spanish-patient-pages/2024/hoja-para-el-paciente-de-jama-240319.pdf"
+   ],
+   "status": "ok",
+   "key": "t:693c4755d55b9496",
+   "slug": "recommendation-prevention-of-child-maltreatment-primary-care",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:71990fd32c835e19": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Speech and Language Delay and Disorders in Children: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-01-23",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2024/hoja-para-el-paciente-de-jama-240123.pdf"
+   ],
+   "status": "ok",
+   "key": "t:71990fd32c835e19",
+   "slug": "recommendation-speech-and-language-delay-and-disorders-in-ch",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:7e3269fdd239d2d8": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Food Insecurity: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/food-insecurity-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2025-03-11",
+   "pdf": [
+    "https://www.aafp.org/dam/AAFP/documents/patient_care/everyone_project/hops19-physician-guide-sdoh.pdf"
+   ],
+   "status": "ok",
+   "key": "t:7e3269fdd239d2d8",
+   "slug": "recommendation-food-insecurity-screening-united-states-preve",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:7fb835ded010c375": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: High Body Mass Index in Children and Adolescents: Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-06-18",
+   "pdf": [
+    "https://downloads.aap.org/AAP/PDF/periodicity_schedule.pdf?_ga=2.231878815.1413452381.1668206139-1862393775.1661884606"
+   ],
+   "status": "ok",
+   "key": "t:7fb835ded010c375",
+   "slug": "recommendation-high-body-mass-index-in-children-and-adolesce",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:89871d363d97fc36": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Falls Prevention in Community-Dwelling Older Adults: Interventions | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-06-04",
+   "pdf": [
+    "https://www.cdc.gov/steadi/pdf/Steadi-Coordinated-Care-Plan.pdf"
+   ],
+   "status": "ok",
+   "key": "t:89871d363d97fc36",
+   "slug": "recommendation-falls-prevention-in-community-dwelling-older-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:8f6dbc9de67eba37": {
+   "source": "who",
+   "org": "WHO",
+   "title": "WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention:...",
+   "url": "https://www.who.int/publications/i/item/9789240121744",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "status": "http-400",
+   "key": "t:8f6dbc9de67eba37",
+   "slug": "who-guideline-for-screening-and-treatment-of-cervical-pre-ca-2",
+   "first_seen": "2026-12-15T16:29:57Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:9597affe8d1b7953": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Syphilis Infection During Pregnancy: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/syphilis-infection-in-pregnancy-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2025-05-13",
+   "pdf": [
+    "https://www.cdc.gov/sti-statistics/media/pdfs/2024/07/2021-STD-Surveillance-Report-PDF_ARCHIVED-2-16-24.pdf",
+    "https://www.cdc.gov/syphilis/media/pdfs/2024/07/Prenatal-Syphilis-Screening-Laws-Web-Document-25-July-2024-final.pdf"
+   ],
+   "status": "ok",
+   "key": "t:9597affe8d1b7953",
+   "slug": "recommendation-syphilis-infection-during-pregnancy-screening",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:9816271ee88b0c2e": {
+   "source": "who",
+   "org": "WHO",
+   "title": "WHO guidelines on the integrated management of obesity in adolescents",
+   "url": "https://www.who.int/publications/i/item/9789240123878",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:9816271ee88b0c2e",
+   "slug": "who-guidelines-on-the-integrated-management-of-obesity-in-ad",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-15T14:52:19Z"
+  },
+  "t:98dbcec09eda77e1": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Abdominal Aortic Aneurysm: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations",
+   "published": "2019-12-10",
+   "status": "ok",
+   "key": "t:98dbcec09eda77e1",
+   "slug": "recommendation-abdominal-aortic-aneurysm-screening-united-st",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T15:37:11Z"
+  },
+  "t:a49ee04847a9a2a5": {
+   "title": "2026 ESC Guidelines for the Management of Heart Failure",
+   "org": "ESC",
+   "published": "2026-08-28",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure/",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:a49ee04847a9a2a5",
+   "slug": "2026-2026-esc-guidelines-for-the-management-of-heart-failure",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "status": "ok"
+  },
+  "t:a5947214d2f72d4a": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Folic Acid Supplementation to Prevent Neural Tube Defects: Preventive Medication | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-08-01",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230801.pdf"
+   ],
+   "status": "ok",
+   "key": "t:a5947214d2f72d4a",
+   "slug": "recommendation-folic-acid-supplementation-to-prevent-neural-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:a71a2af78dd1b020": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Prevention of Acquisition of HIV: Preexposure Prophylaxis | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-08-22",
+   "pdf": [
+    "https://www.cdc.gov/hiv/pdf/risk/prep/cdc-hiv-prep-guidelines-2021.pdf",
+    "https://www.cdc.gov/hiv/pdf/risk/prep/cdc-hiv-prep-provider-supplement-2021.pdf",
+    "https://www.cdc.gov/hiv/pdf/library/slidesets/cdc-hiv-infection-stage-3-2019.pdf"
+   ],
+   "status": "ok",
+   "key": "t:a71a2af78dd1b020",
+   "slug": "recommendation-prevention-of-acquisition-of-hiv-preexposure-",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:aa54280af808bb9d": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Lipid Disorders in Children and Adolescents: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lipid-disorders-in-children-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2023-07-18",
+   "pdf": [
+    "https://sites.jamanetwork.com/spanish-patient-pages/2023/hoja-para-el-paciente-de-jama-230718.pdf"
+   ],
+   "status": "ok",
+   "key": "t:aa54280af808bb9d",
+   "slug": "recommendation-lipid-disorders-in-children-and-adolescents-s",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-15T16:29:57Z"
+  },
+  "t:b26deb72bdff8932": {
+   "title": "2024 KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD",
+   "org": "KDIGO",
+   "published": "2024-03-13",
+   "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:b26deb72bdff8932",
+   "slug": "2024-2024-kdigo-clinical-practice-guideline-for-the-evaluation-an",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:c15e3e61e0b8694c": {
+   "source": "esc",
+   "org": "ESC",
+   "title": "2026 ESC Guidelines on Cardiac Rehabilitation",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiac-rehabilitation/",
+   "kind": "guideline",
+   "listed_at": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/",
+   "published": "",
+   "status": "ok",
+   "key": "t:c15e3e61e0b8694c",
+   "slug": "2026-esc-guidelines-on-cardiac-rehabilitation",
+   "first_seen": "2026-12-15T14:52:19Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:c35a038dbc3b8b4f": {
+   "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+   "org": "ESC",
+   "published": "2025-08-29",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/valvular-heart-disease/",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:c35a038dbc3b8b4f",
+   "slug": "2025-2025-esc-eacts-guidelines-for-the-management-of-valvular-hea",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:c761110f8ccd6ec0": {
+   "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
+   "org": "ESC",
+   "published": "2024-08-30",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:c761110f8ccd6ec0",
+   "slug": "2024-2024-esc-guidelines-for-the-management-of-atrial-fibrillatio",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:cc0c1f7c7e35efa3": {
+   "title": "2026 ESC Guidelines for the Management of Cardiovascular Disease and Chronic Kidney Disease",
+   "org": "ESC",
+   "published": "2026-08-28",
+   "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cvd-chronic-kidney-disease/",
+   "kind": "guideline",
+   "tier": "top",
+   "source": "seed",
+   "key": "t:cc0c1f7c7e35efa3",
+   "slug": "2026-2026-esc-guidelines-for-the-management-of-cardiovascular-dis",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z",
+   "status": "ok"
+  },
+  "t:d8af0681f2eded20": {
+   "source": "who",
+   "org": "WHO",
+   "title": "WHO guidelines on the management of advanced HIV disease",
+   "url": "https://www.who.int/publications/i/item/9789240118164",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:d8af0681f2eded20",
+   "slug": "who-guidelines-on-the-management-of-advanced-hiv-disease",
+   "first_seen": "2026-12-15T15:01:44Z",
+   "last_seen": "2026-12-15T15:01:44Z"
+  },
+  "t:e2e16792c1f5cb52": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Breast Cancer: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2024-04-30",
+   "pdf": [
+    "https://www.uspreventiveservicestaskforce.org/uspstf/sites/default/files/2024-04/breast-cancer-screening-final-rec-infographic.pdf",
+    "https://www.uspreventiveservicestaskforce.org/uspstf/sites/default/files/file/supporting_documents/breast-cancer-screening-final-rec-bulletin.pdf",
+    "https://www.cdc.gov/nchs/data/hus/hus18.pdf"
+   ],
+   "status": "ok",
+   "key": "t:e2e16792c1f5cb52",
+   "slug": "recommendation-breast-cancer-screening-united-states-prevent",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:e41f0c9e446aef8b": {
+   "source": "uspstf",
+   "org": "USPSTF",
+   "title": "Recommendation: Osteoporosis to Prevent Fractures: Screening | United States Preventive Services Taskforce",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+   "kind": "recommendation",
+   "listed_at": "https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P",
+   "published": "2025-01-14",
+   "status": "ok",
+   "key": "t:e41f0c9e446aef8b",
+   "slug": "recommendation-osteoporosis-to-prevent-fractures-screening-u",
+   "first_seen": "2026-12-15T14:49:47Z",
+   "last_seen": "2026-12-19T10:51:17Z"
+  },
+  "t:f49a424cd21d21b5": {
+   "source": "who",
+   "org": "WHO",
+   "title": "Guideline for the prevention, diagnosis and treatment of infertility",
+   "url": "https://www.who.int/publications/i/item/9789240115774",
+   "kind": "guideline",
+   "listed_at": "https://www.who.int/publications/who-guidelines",
+   "published": "",
+   "status": "ok",
+   "key": "t:f49a424cd21d21b5",
+   "slug": "guideline-for-the-prevention-diagnosis-and-treatment-of-infe",
+   "first_seen": "2026-12-15T15:01:44Z",
+   "last_seen": "2026-12-15T15:01:44Z"
+  }
+ }
+}

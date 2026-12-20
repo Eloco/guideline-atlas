@@ -1,0 +1,52 @@
+name: links
+
+# Weekly, and never on push: a sweep that runs on every commit turns network
+# noise into a red badge nobody reads. This one reports; it does not gate.
+
+on:
+  schedule:
+    - cron: "40 3 * * 1"      # Mondays 03:40 UTC, off-peak
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Probe only the first N links (0 = all)"
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe published links
+        env:
+          LIMIT: ${{ github.event.inputs.limit || '0' }}
+        run: |
+          set -euo pipefail
+          python3 scripts/check_links.py --limit "$LIMIT" | tee links-summary.txt
+
+      - name: Job summary
+        if: always()
+        run: |
+          {
+            echo "### Link sweep"
+            echo '```'
+            cat links-summary.txt 2>/dev/null || echo "no output"
+            echo '```'
+            echo "Full detail is in the artifact \`links-csv\`."
+            echo "Only **fail** rows need action: 404/410 on both routes."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: links-csv
+          path: data/links.csv
+          if-no-files-found: ignore

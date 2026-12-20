@@ -1,0 +1,13 @@
+pdf/
+*.pyc
+__pycache__/
+.engine/
+run-summary.json
+.DS_Store
+
+# materialized at deploy time from data/index.json
+docs/index.json
+
+# link sweep output, rebuilt weekly
+data/links.csv
+links-summary.txt
