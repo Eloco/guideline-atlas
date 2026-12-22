@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 1,
-  "generated_at": "2026-12-19T10:51:17Z",
+  "generated_at": "2026-12-22T12:47:38Z",
   "count": 122
  },
  "items": {
@@ -62,7 +62,7 @@
    "key": "doi:10.1016/j.chest.2025.12.017",
    "slug": "2026-the-canadian-thoracic-society-canadian-sleep-society-guideli",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -83,7 +83,7 @@
    "key": "doi:10.1016/j.chest.2026.06.006",
    "slug": "2026-pulmonary-embolism-reporting-and-data-system-pe-rads-v2026-f",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -103,7 +103,7 @@
    "key": "doi:10.1016/j.chest.2026.06.057",
    "slug": "2026-management-of-adult-bronchiectasis-an-american-college-of-ch",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -122,7 +122,7 @@
    "key": "doi:10.1016/j.chest.2026.06.058",
    "slug": "2026-osa-in-pregnancy-an-american-college-of-chest-physicians-cli",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -141,7 +141,7 @@
    "key": "doi:10.1016/j.chest.2026.08.038",
    "slug": "2026-tobacco-treatment-in-the-inpatient-setting-an-american-colle",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -160,7 +160,7 @@
    "key": "doi:10.1016/j.chest.2026.08.049",
    "slug": "2026-social-media-and-crisis-care-principles-during-pandemics-and",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Chest",
    "pubtypes": [
     "Journal Article",
@@ -179,7 +179,7 @@
    "key": "doi:10.1016/j.jacc.2025.07.010",
    "slug": "2025-2025-aha-acc-guideline-for-the-prevention-detection-evaluati",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "doi:10.1016/j.jacc.2025.09.003": {
    "source": "pubmed",
@@ -229,7 +229,7 @@
    "key": "doi:10.1016/j.jacc.2025.10.015",
    "slug": "2026-opposing-legislative-mandates-for-ecg-screening-in-competiti",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -263,7 +263,7 @@
    "key": "doi:10.1016/j.jacc.2025.11.001",
    "slug": "2026-optimization-of-postpartum-care-for-patients-with-and-at-ris",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -297,7 +297,7 @@
    "key": "doi:10.1016/j.jacc.2025.11.005",
    "slug": "2026-2026-aha-acc-accp-acep-chest-scai-shm-sir-svm",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "also_dois": [
     "10.1161/CIR.0000000000001415"
    ],
@@ -338,7 +338,7 @@
    "key": "doi:10.1016/j.jacc.2025.11.016",
    "slug": "2026-2026-acc-aha-guideline-for-the-management-of-dyslipidemia",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "also_urls": [
     "https://pubmed.ncbi.nlm.nih.gov/41824590/"
@@ -360,7 +360,7 @@
    "key": "doi:10.1016/j.jacc.2025.11.020",
    "slug": "2026-outpatient-management-of-isolated-left-to-right-shunt-lesion",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -394,7 +394,7 @@
    "key": "doi:10.1016/j.jacc.2025.12.023",
    "slug": "2026-2026-acute-pulmonary-embolism-guideline-at-a-glance",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -413,7 +413,7 @@
    "key": "doi:10.1016/j.jacc.2026.01.074",
    "slug": "2026-2026-acc-aha-hrs-advanced-training-statement-on-clinical-car",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -432,7 +432,7 @@
    "key": "doi:10.1016/j.jacc.2026.02.4869",
    "slug": "2026-clinical-guidelines-as-a-continuous-work-in-progress-moving-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -451,7 +451,7 @@
    "key": "doi:10.1016/j.jacc.2026.02.4872",
    "slug": "2026-2026-dyslipidemia-guideline-at-a-glance",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -470,7 +470,7 @@
    "key": "doi:10.1016/j.jacc.2026.02.5069",
    "slug": "2026-operator-and-institutional-recommendations-and-requirements-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -489,7 +489,7 @@
    "key": "doi:10.1016/j.jacc.2026.03.056",
    "slug": "2026-2026-aha-acc-ada-asn-guideline-for-the-prevention-detection",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "also_dois": [
     "10.1161/CIR.0000000000001453"
    ],
@@ -515,7 +515,7 @@
    "key": "doi:10.1016/j.jacc.2026.05.033",
    "slug": "2026-direct-oral-anticoagulants-in-primary-and-secondary-preventi",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "pubtypes": [
     "Journal Article",
@@ -535,7 +535,7 @@
    "key": "doi:10.1016/j.jacc.2026.06.017",
    "slug": "2026-2026-aha-acc-acs-asnc-hrs-sca-scct-scmr-svm",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "also_dois": [
     "10.1161/CIR.0000000000001472"
    ],
@@ -560,7 +560,7 @@
    "key": "doi:10.1016/j.jacc.2026.08.038",
    "slug": "2026-2026-acc-aha-guideline-on-the-primary-prevention-of-cardiova",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Coll Cardiol",
    "also_urls": [
     "https://pubmed.ncbi.nlm.nih.gov/43170459/"
@@ -589,7 +589,7 @@
    "key": "doi:10.1016/j.jacc.2026.10.060",
    "slug": "2026-2026-aha-acc-amssm-hrs-paces-scmr-guideline-for-the",
    "first_seen": "2026-12-18T11:26:45Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "doi:10.1016/j.jchf.2026.102943": {
    "source": "pubmed",
@@ -603,7 +603,7 @@
    "key": "doi:10.1016/j.jchf.2026.102943",
    "slug": "2026-kidney-disease-and-heart-failure-recent-advances-and-current",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "also_dois": [
     "10.1016/j.kint.2025.10.011"
    ],
@@ -659,7 +659,7 @@
    "key": "doi:10.1016/j.kint.2026.04.040",
    "slug": "2026-the-hear-my-last-wish-initiative-leveraging-voiceprint-techn",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Kidney Int",
    "pubtypes": [
     "Journal Article",
@@ -678,7 +678,7 @@
    "key": "doi:10.1016/j.kint.2026.09.015",
    "slug": "2026-technology-supported-solutions-to-improve-guideline-informed",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Kidney Int",
    "pubtypes": [
     "Journal Article",
@@ -732,7 +732,7 @@
    "key": "doi:10.1053/j.gastro.2026.03.006",
    "slug": "2026-aga-clinical-practice-update-on-risk-stratification-and-emer",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Gastroenterology",
    "pubtypes": [
     "Journal Article",
@@ -752,7 +752,7 @@
    "key": "doi:10.1053/j.gastro.2026.03.008",
    "slug": "2026-aga-clinical-practice-update-on-management-of-clostridioides",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Gastroenterology",
    "pubtypes": [
     "Journal Article",
@@ -772,7 +772,7 @@
    "key": "doi:10.1053/j.gastro.2026.08.025",
    "slug": "2026-aga-aasld-clinical-practice-guideline-on-management-of-prima",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Gastroenterology",
    "pubtypes": [
     "Journal Article",
@@ -791,7 +791,7 @@
    "key": "doi:10.1093/ajrccm/aamag302",
    "slug": "2026-noninvasive-respiratory-support-for-adult-patients-with-acut",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Am J Respir Crit Care Med",
    "pubtypes": [
     "Journal Article",
@@ -810,7 +810,7 @@
    "key": "doi:10.1093/ajrccm/aamag375",
    "slug": "2026-an-update-to-the-classification-evaluation-and-management-of",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Am J Respir Crit Care Med",
    "pubtypes": [
     "Journal Article",
@@ -889,7 +889,7 @@
    "key": "doi:10.1093/cid/ciaf680",
    "slug": "2026-2025-clinical-practice-guideline-update-by-the-infectious-di-2",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -909,7 +909,7 @@
    "key": "doi:10.1093/cid/ciaf681",
    "slug": "2026-2025-clinical-practice-guideline-update-by-the-infectious-di-3",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -929,7 +929,7 @@
    "key": "doi:10.1093/cid/ciag114",
    "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -949,7 +949,7 @@
    "key": "doi:10.1093/cid/ciag115",
    "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the-2",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -969,7 +969,7 @@
    "key": "doi:10.1093/cid/ciag116",
    "slug": "2026-idsa-2025-guideline-on-the-use-of-vaccines-for-the",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -990,7 +990,7 @@
    "key": "doi:10.1093/cid/ciag117",
    "slug": "2026-idsa-2025-guidelines-on-the-use-of-vaccines-for-the-3",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Clin Infect Dis",
    "pubtypes": [
     "Journal Article",
@@ -1011,7 +1011,7 @@
    "key": "doi:10.1093/eurheartj/ehag188",
    "slug": "2026-cardiac-evaluation-of-paediatric-athletes",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Eur Heart J",
    "pubtypes": [
     "Journal Article",
@@ -1031,7 +1031,7 @@
    "key": "doi:10.1161/cir.0000000000001423",
    "slug": "2026-2026-acc-aha-aacvpr-abc-acpm-ada-ags-apha-aspc",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Circulation",
    "pubtypes": [
     "Journal Article",
@@ -1050,7 +1050,7 @@
    "key": "doi:10.1183/13993003.00097-2026",
    "slug": "2026-ers-esge-ests-clinical-practice-guidelines-on-endobronchial-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Eur Respir J",
    "pubtypes": [
     "Journal Article",
@@ -1069,7 +1069,7 @@
    "key": "doi:10.1183/13993003.01178-2026",
    "slug": "2026-european-respiratory-society-clinical-practice-guidelines-up",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Eur Respir J",
    "pubtypes": [
     "Journal Article",
@@ -1094,7 +1094,7 @@
    "key": "doi:10.1183/13993003.01186-2026",
    "slug": "2026-ers-esrs-clinical-practice-guideline-for-continuous-positive",
    "first_seen": "2026-12-18T11:26:45Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "doi:10.1183/13993003.02224-2025": {
    "source": "pubmed",
@@ -1108,7 +1108,7 @@
    "key": "doi:10.1183/13993003.02224-2025",
    "slug": "2026-clinical-practice-guideline-for-the-diagnosis-of-granulomato",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Eur Respir J",
    "pubtypes": [
     "Journal Article",
@@ -1127,7 +1127,7 @@
    "key": "doi:10.1183/13993003.02611-2025",
    "slug": "2026-clinical-practice-guideline-for-long-covid-prevention-and-tr",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Eur Respir J",
    "pubtypes": [
     "Journal Article",
@@ -1161,7 +1161,7 @@
    "key": "doi:10.1212/wnl.0000000000214881",
    "slug": "2026-pharmacologic-treatment-for-migraine-prevention-in-adults-pr",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Neurology",
    "pubtypes": [
     "Journal Article",
@@ -1180,7 +1180,7 @@
    "key": "doi:10.1681/asn.0000001068",
    "slug": "2026-asn-kidney-health-guidance-on-conservative-management-in-peo",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Soc Nephrol",
    "pubtypes": [
     "Journal Article",
@@ -1199,7 +1199,7 @@
    "key": "doi:10.1681/asn.0000001230",
    "slug": "2026-executive-summary-of-the-asn-kidney-health-guidance-on-the",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Soc Nephrol",
    "pubtypes": [
     "Journal Article",
@@ -1218,7 +1218,7 @@
    "key": "doi:10.1681/asn.0000001231",
    "slug": "2026-asn-kidney-health-guidance-on-the-cardiovascular-kidney-meta",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "J Am Soc Nephrol",
    "pubtypes": [
     "Journal Article",
@@ -1252,7 +1252,7 @@
    "key": "doi:10.7326/annals-25-02714",
    "slug": "2026-pharmacologic-treatments-with-lifestyle-modifications-in-non",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1271,7 +1271,7 @@
    "key": "doi:10.7326/annals-25-03080",
    "slug": "2026-a-synopsis-of-the-2025-u-s-department-of-veterans",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1324,7 +1324,7 @@
    "key": "doi:10.7326/annals-25-05026",
    "slug": "2026-covid-19-vaccines-for-2025-2026-in-adults-who-are",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1343,7 +1343,7 @@
    "key": "doi:10.7326/annals-25-05116",
    "slug": "2026-screening-for-breast-cancer-in-asymptomatic-average-risk-adu",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1362,7 +1362,7 @@
    "key": "doi:10.7326/annals-25-05485",
    "slug": "2026-respiratory-syncytial-virus-vaccines-in-adults-who-are-not-p",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1381,7 +1381,7 @@
    "key": "doi:10.7326/annals-26-00676",
    "slug": "2026-adult-overweight-and-obesity-management-updates-from-the-202",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1400,7 +1400,7 @@
    "key": "doi:10.7326/annals-26-01205",
    "slug": "2026-pharmacologic-treatments-for-females-with-menopausal-vasomot",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1419,7 +1419,7 @@
    "key": "doi:10.7326/annals-26-01374",
    "slug": "2026-a-synopsis-of-the-2025-u-s-department-of-veterans-2",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1438,7 +1438,7 @@
    "key": "doi:10.7326/annals-26-01499",
    "slug": "2026-tobacco-use-treatment-synopsis-of-the-2026-u-s-department",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1457,7 +1457,7 @@
    "key": "doi:10.7326/annals-26-02326",
    "slug": "2026-evaluation-and-management-of-anemia-in-chronic-kidney-diseas",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "journal": "Ann Intern Med",
    "pubtypes": [
     "Journal Article",
@@ -1562,7 +1562,7 @@
    "key": "t:1755ae85f998c490",
    "slug": "2025-2026-gold-report-global-strategy-for-prevention-diagnosis-an",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:1f9888df498ff2c8": {
    "source": "uspstf",
@@ -1593,7 +1593,7 @@
    "key": "t:1fdb260fae5b2a48",
    "slug": "fifth-universal-definition-of-myocardial-infarction-2026",
    "first_seen": "2026-12-15T14:52:19Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:3242ccbb2ba40314": {
    "source": "uspstf",
@@ -1610,7 +1610,10 @@
    "key": "t:3242ccbb2ba40314",
    "slug": "recommendation-intimate-partner-violence-and-caregiver-abuse",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/intimate-partner-violence-and-abuse-of-elderly-and-vulnerable-adults-screening"
+   ]
   },
   "t:35e6aa55b3ad83c9": {
    "source": "gold",
@@ -1664,7 +1667,10 @@
    "key": "t:3c6022cc9ede9752",
    "slug": "recommendation-hypertensive-disorders-of-pregnancy-screening",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/hypertensive-disorders-pregnancy-screening"
+   ]
   },
   "t:3f93bd4808d4b559": {
    "source": "who",
@@ -1697,7 +1703,10 @@
    "key": "t:4b4b8602d8ee50f2",
    "slug": "recommendation-oral-health-in-adults-screening-and-preventiv",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/oral-health-adults-screening-preventive-interventions"
+   ]
   },
   "t:4cb8bac7ede7b091": {
    "source": "uspstf",
@@ -1729,7 +1738,7 @@
    "key": "t:5317aa8f1dd5e13e",
    "slug": "guidelines-for-the-prevention-of-bloodstream-infections-and-",
    "first_seen": "2026-12-15T14:52:19Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:53369b5e4d2ce947": {
    "source": "uspstf",
@@ -1743,7 +1752,10 @@
    "key": "t:53369b5e4d2ce947",
    "slug": "recommendation-breastfeeding-primary-care-behavioral-counsel",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/breastfeeding-primary-care-interventions"
+   ]
   },
   "t:54376acff743e65e": {
    "title": "Standards of Care in Diabetes—2026",
@@ -1756,7 +1768,7 @@
    "key": "t:54376acff743e65e",
    "slug": "2025-standards-of-care-in-diabetes-2026",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:54d9e55b41fc830d": {
    "source": "uspstf",
@@ -1775,7 +1787,10 @@
    "key": "t:54d9e55b41fc830d",
    "slug": "recommendation-oral-health-in-children-and-adolescents-aged-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/oral-health-children-adolescents-screening-preventive-interventions"
+   ]
   },
   "t:5ed28e9961fa816c": {
    "source": "who",
@@ -1803,7 +1818,10 @@
    "key": "t:60e5ef3898405581",
    "slug": "recommendation-iron-deficiency-and-iron-deficiency-anemia-du",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/iron-deficiency-anemia-in-pregnant-women-screening-and-supplementation"
+   ]
   },
   "t:6466dde991ba5f88": {
    "source": "uspstf",
@@ -1839,7 +1857,10 @@
    "key": "t:693c4755d55b9496",
    "slug": "recommendation-prevention-of-child-maltreatment-primary-care",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/child-maltreatment-primary-care-interventions"
+   ]
   },
   "t:71990fd32c835e19": {
    "source": "uspstf",
@@ -1856,7 +1877,10 @@
    "key": "t:71990fd32c835e19",
    "slug": "recommendation-speech-and-language-delay-and-disorders-in-ch",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/speech-and-language-delay-and-disorders-in-children-age-5-and-younger-screening"
+   ]
   },
   "t:7e3269fdd239d2d8": {
    "source": "uspstf",
@@ -1873,7 +1897,10 @@
    "key": "t:7e3269fdd239d2d8",
    "slug": "recommendation-food-insecurity-screening-united-states-preve",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/food-insecurity-screening"
+   ]
   },
   "t:7fb835ded010c375": {
    "source": "uspstf",
@@ -1890,7 +1917,10 @@
    "key": "t:7fb835ded010c375",
    "slug": "recommendation-high-body-mass-index-in-children-and-adolesce",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/obesity-in-children-and-adolescents-screening"
+   ]
   },
   "t:89871d363d97fc36": {
    "source": "uspstf",
@@ -1907,7 +1937,10 @@
    "key": "t:89871d363d97fc36",
    "slug": "recommendation-falls-prevention-in-community-dwelling-older-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/falls-prevention-community-dwelling-older-adults-interventions"
+   ]
   },
   "t:8f6dbc9de67eba37": {
    "source": "who",
@@ -1938,7 +1971,10 @@
    "key": "t:9597affe8d1b7953",
    "slug": "recommendation-syphilis-infection-during-pregnancy-screening",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/syphilis-infection-in-pregnancy-screening"
+   ]
   },
   "t:9816271ee88b0c2e": {
    "source": "who",
@@ -1979,7 +2015,7 @@
    "key": "t:a49ee04847a9a2a5",
    "slug": "2026-2026-esc-guidelines-for-the-management-of-heart-failure",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "status": "ok"
   },
   "t:a5947214d2f72d4a": {
@@ -2016,7 +2052,10 @@
    "key": "t:a71a2af78dd1b020",
    "slug": "recommendation-prevention-of-acquisition-of-hiv-preexposure-",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-15T16:29:57Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/prevention-of-human-immunodeficiency-virus-hiv-infection-pre-exposure-prophylaxis"
+   ]
   },
   "t:aa54280af808bb9d": {
    "source": "uspstf",
@@ -2046,7 +2085,7 @@
    "key": "t:b26deb72bdff8932",
    "slug": "2024-2024-kdigo-clinical-practice-guideline-for-the-evaluation-an",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:c15e3e61e0b8694c": {
    "source": "esc",
@@ -2060,7 +2099,7 @@
    "key": "t:c15e3e61e0b8694c",
    "slug": "2026-esc-guidelines-on-cardiac-rehabilitation",
    "first_seen": "2026-12-15T14:52:19Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:c35a038dbc3b8b4f": {
    "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
@@ -2073,7 +2112,7 @@
    "key": "t:c35a038dbc3b8b4f",
    "slug": "2025-2025-esc-eacts-guidelines-for-the-management-of-valvular-hea",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:c761110f8ccd6ec0": {
    "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
@@ -2086,7 +2125,7 @@
    "key": "t:c761110f8ccd6ec0",
    "slug": "2024-2024-esc-guidelines-for-the-management-of-atrial-fibrillatio",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z"
   },
   "t:cc0c1f7c7e35efa3": {
    "title": "2026 ESC Guidelines for the Management of Cardiovascular Disease and Chronic Kidney Disease",
@@ -2099,7 +2138,7 @@
    "key": "t:cc0c1f7c7e35efa3",
    "slug": "2026-2026-esc-guidelines-for-the-management-of-cardiovascular-dis",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z",
+   "last_seen": "2026-12-22T12:47:38Z",
    "status": "ok"
   },
   "t:d8af0681f2eded20": {
@@ -2133,7 +2172,10 @@
    "key": "t:e2e16792c1f5cb52",
    "slug": "recommendation-breast-cancer-screening-united-states-prevent",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/breast-cancer-screening"
+   ]
   },
   "t:e41f0c9e446aef8b": {
    "source": "uspstf",
@@ -2147,7 +2189,10 @@
    "key": "t:e41f0c9e446aef8b",
    "slug": "recommendation-osteoporosis-to-prevent-fractures-screening-u",
    "first_seen": "2026-12-15T14:49:47Z",
-   "last_seen": "2026-12-19T10:51:17Z"
+   "last_seen": "2026-12-22T12:47:38Z",
+   "also_urls": [
+    "https://uspstf.ahrq.gov/uspstf/recommendation/osteoporosis-screening"
+   ]
   },
   "t:f49a424cd21d21b5": {
    "source": "who",
